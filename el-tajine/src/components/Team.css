@@ -1,0 +1,88 @@
+.team {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #FAF9F6;
+}
+
+.team h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #3E2723;
+}
+
+.team-members {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* Allow team members to wrap to the next line */
+}
+
+.team-member {
+  max-width: 300px;
+  transition: all 0.3s ease;
+}
+
+.team-member:hover {
+  transform: scale(1.05);
+}
+
+.team-member img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.team-member h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #3E2723;
+}
+
+.team-member p {
+  font-size: 1.1rem;
+  color: #2C2C2C;
+}
+
+@media (max-width: 768px) {
+  .team-members {
+    gap: 1rem; /* Reduce gap on smaller screens */
+  }
+
+  .team-member {
+    max-width: 45%; /* Allow two members per row on tablets */
+  }
+
+  .team-member img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .team-member h3 {
+    font-size: 1.3rem;
+  }
+
+  .team-member p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-member {
+    max-width: 90%; /* One member per row on small mobile devices */
+  }
+
+  .team-member img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .team-member h3 {
+    font-size: 1.2rem;
+  }
+
+  .team-member p {
+    font-size: 0.9rem;
+  }
+}

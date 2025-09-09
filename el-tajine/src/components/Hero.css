@@ -1,0 +1,91 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  background-image: url('/placeholder-image/louis-hansel-k2ZCm7LCj8E-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(100%);
+  color: #FAF9F6;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 0;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 0;
+  color: #FAF9F6;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  color: #FAF9F6;
+}
+
+.cta-button {
+  background-color: #D35400;
+  color: #FAF9F6;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  transition: all 0.3s ease;
+
+}
+
+.cta-button:hover {
+  background-color: #6B8E23;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .cta-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .cta-button {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
